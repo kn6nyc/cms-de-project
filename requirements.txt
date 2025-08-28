@@ -1,0 +1,10 @@
+boto3
+requests
+pandas
+pyarrow
+snowflake-connector-python
+snowflake-sqlalchemy
+dbt-snowflake
+great-expectations
+pytest
+python-dotenv
