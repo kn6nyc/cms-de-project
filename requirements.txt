@@ -7,4 +7,6 @@ snowflake-sqlalchemy
 dbt-snowflake
 great-expectations
 pytest
+pyspark
 python-dotenv
+snowflake-connector-python

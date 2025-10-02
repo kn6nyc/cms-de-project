@@ -4,7 +4,9 @@
   "features": {
     "ghcr.io/devcontainers/features/aws-cli:1": {},
     "ghcr.io/devcontainers/features/docker-in-docker:2": {},
-    "ghcr.io/devcontainers/features/node:1": { "version": "18" }
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "18"
+    }
   },
   "settings": {
     "terminal.integrated.defaultProfile.linux": "bash"
@@ -15,8 +17,12 @@
     "ms-ossdata.vscode-dbt-power-user",
     "ms-python.vscode-pylance"
   ],
-  "postCreateCommand": "pip install -r requirements.txt",
+  "postCreateCommand": "python -m pip install --upgrade pip && pip install -r requirements.txt",
   "mounts": [
-  "source=${localWorkspaceFolder}/.env,target=/workspaces/cms-de-project/.env,type=bind"
-]
+    "source=${localWorkspaceFolder}/.env,target=/workspaces/cms-de-project/.env,type=bind"
+  ],
+  "runArgs": [
+    "--env-file",
+    "${localWorkspaceFolder}/.env"
+  ]
 }
