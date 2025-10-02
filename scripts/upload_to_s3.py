@@ -1,7 +1,7 @@
 import boto3
 
 
-def upload_json_bytes(body: bytes, bucket: str, key: str, **extra):
+def upload_json(body: bytes, bucket: str, key: str, **extra):
     boto3.client("s3").put_object(
         Bucket=bucket, Key=key, Body=body,
         ContentType=extra.get("content_type", "application/json"),
